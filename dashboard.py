@@ -23,7 +23,7 @@ def main():
     .cp-line {border-top:1px solid #ffffff38;padding-top:.85rem;margin-top:.5rem}
     .cp-card svg {float:right;width:32%;max-width:134px}
     </style>
-    <div class="cp-tag">TK 4804 &nbsp; / &nbsp; KECERDASAN BUATAN</div>
+    <div class="cp-tag">Kelompok 8 &nbsp; / &nbsp; KECERDASAN BUATAN</div>
     """, unsafe_allow_html=True)
     st.title("CaloriePredict")
     st.caption("Estimasi kalori per sesi olahraga · Regresi linear berganda")
